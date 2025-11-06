@@ -1,3 +1,7 @@
+# Phia Social & Search Dashboard
+# Prototype built with synthetic data to demonstrate internal performance reporting
+# Author: Andrew Talone
+
 import streamlit as st
 import pandas as pd
 import numpy as np
